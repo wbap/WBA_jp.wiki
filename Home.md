@@ -1,1 +1,8 @@
 全脳アーキテクチャの[参照モデル](https://ja.wikipedia.org/wiki/参照モデル)を記述します。
+脳器官の種別としてはヒトに準拠しますが、すべての脳器官、部位を記述するわけではありません。
+
+[[脳器官リスト]]
+
+参考文献：
+* [The Cognitive Computational Neuroscience Book](https://grey.colorado.edu/CompCogNeuro/index.php/CCNBook/Main)
+* [The Virtual Brain Project | Institut de Neurosciences des Systèmes](http://ins.univ-amu.fr/cross-cutting-research/the-virtual-brain-project/)
