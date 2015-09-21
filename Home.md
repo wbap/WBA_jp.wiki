@@ -1,0 +1,1 @@
+全脳アーキテクチャの[参照モデル](https://ja.wikipedia.org/wiki/参照モデル)を記述します。
