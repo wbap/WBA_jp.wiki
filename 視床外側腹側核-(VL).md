@@ -6,8 +6,8 @@ VL
 
 ####入力
 * 小脳核（グルタミン酸）
-* 淡蒼球（GABA）
-* 黒質（GABA）
+* [[淡蒼球]]（GABA）
+* [[黒質]]（GABA）
 
 ####参考
 * [Executive](https://grey.colorado.edu/CompCogNeuro/index.php/CCNBook/Executive)（CCNBook）
