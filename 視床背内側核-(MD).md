@@ -2,11 +2,12 @@
 MD
 
 ####機能
-運動制御
+記憶、運動制御
 
 ####入力
 * [[扁桃核]]
 * [[嗅周野]]
+* [[前頭前野]]
 
 ![Thalamic pathways underlying prefrontal cortex–medial temporal lobe oscillatory interactions](http://www.cell.com/cms/attachment/2022554607/2042631541/gr1.jpg)
 
