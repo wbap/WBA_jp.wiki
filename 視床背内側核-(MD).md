@@ -6,7 +6,7 @@ MD
 
 ####入力
 * [[扁桃核]]
-* 臭皮質
+* [[嗅周野]]
 
 ![Thalamic pathways underlying prefrontal cortex–medial temporal lobe oscillatory interactions](http://www.cell.com/cms/attachment/2022554607/2042631541/gr1.jpg)
 
