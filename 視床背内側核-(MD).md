@@ -8,7 +8,7 @@ MD
 * [[扁桃核]]
 * 臭皮質
 
-![http://www.cell.com/cms/attachment/2022554607/2042631541/gr1.jpg](Thalamic pathways underlyingprefrontal cortex–medial temporal lobeoscillatory interactions)
+![Thalamic pathways underlying prefrontal cortex–medial temporal lobe oscillatory interactions](http://www.cell.com/cms/attachment/2022554607/2042631541/gr1.jpg)
 
 ####参考
 * [Executive](https://grey.colorado.edu/CompCogNeuro/index.php/CCNBook/Executive)（CCNBook）
