@@ -1,6 +1,5 @@
 ####対応領域
-MD
-
+MD<br>
 上位領域：[[視床]]
 
 ####機能
@@ -11,7 +10,7 @@ MD
 * [[嗅周野]]
 * [[前頭前野]]
 
-![Thalamic pathways underlying prefrontal cortex–medial temporal lobe oscillatory interactions](http://www.cell.com/cms/attachment/2022554607/2042631541/gr1.jpg)
+![Thalamic pathways underlying prefrontal cortex–medial temporal lobe oscillatory interactions](http://www.cell.com/cms/attachment/2022554607/2042631541/gr1.jpg)<br>
 dlPFC: 背外側前頭前野, mPFC: 内側前頭前野, oPFC: [[眼窩前頭皮質]](OFC)
 
 ####参考
