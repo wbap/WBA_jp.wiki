@@ -11,7 +11,8 @@ MD<br>
 * [[前頭前野]]
 
 ![Thalamic pathways underlying prefrontal cortex–medial temporal lobe oscillatory interactions](http://www.cell.com/cms/attachment/2022554607/2042631541/gr1.jpg)<br>
-dlPFC: 背外側前頭前野, mPFC: 内側前頭前野, oPFC: [[眼窩前頭皮質]](OFC)
+dlPFC: 背外側前頭前野, mPFC: 内側前頭前野, oPFC: [[眼窩前頭皮質]](OFC)<br>
+from _[Thalamic pathways underlying prefrontal cortex–medial temporal lobe oscillatory interactions](http://www.sciencedirect.com/science/article/pii/S0166223614001763)_, N.A. Ketz, O. Jensen, and R.C. O’Reilly
 
 ####参考
 * [Executive](https://grey.colorado.edu/CompCogNeuro/index.php/CCNBook/Executive)（CCNBook）
