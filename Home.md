@@ -12,4 +12,4 @@
 参考文献：
 * [The Cognitive Computational Neuroscience Book](https://grey.colorado.edu/CompCogNeuro/index.php/CCNBook/Main)
 * [The Virtual Brain Project | Institut de Neurosciences des Systèmes](http://ins.univ-amu.fr/cross-cutting-research/the-virtual-brain-project/)
-* [Cognitive Consilience（脳回路図）|http://www.frontiersin.org/files/cognitiveconsilience/index.html]
+* [Cognitive Consilience（脳回路図）](http://www.frontiersin.org/files/cognitiveconsilience/index.html)
