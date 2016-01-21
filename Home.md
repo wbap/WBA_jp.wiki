@@ -13,3 +13,4 @@
 * [The Cognitive Computational Neuroscience Book](https://grey.colorado.edu/CompCogNeuro/index.php/CCNBook/Main)
 * [The Virtual Brain Project | Institut de Neurosciences des Systèmes](http://ins.univ-amu.fr/cross-cutting-research/the-virtual-brain-project/)
 * [Cognitive Consilience（脳回路図）](http://www.frontiersin.org/files/cognitiveconsilience/index.html)
+* [脳＠檸檬―戯れ](http://afro.s268.xrea.com/cgi-bin/concept.cgi?mode=text&title=%94%5D)
