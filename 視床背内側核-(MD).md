@@ -9,6 +9,7 @@ MD<br>
 * [[扁桃核]]
 * [[嗅周野]]
 * [[前頭前野]]
+* 腹側[[淡蒼球]] (cf. [側坐核](https://ja.wikipedia.org/wiki/側坐核))
 
 ![Thalamic pathways underlying prefrontal cortex–medial temporal lobe oscillatory interactions](http://www.cell.com/cms/attachment/2022554607/2042631541/gr1.jpg)<br>
 dlPFC: 背外側前頭前野, mPFC: 内側前頭前野, oPFC: [[眼窩前頭皮質]](OFC)<br>
