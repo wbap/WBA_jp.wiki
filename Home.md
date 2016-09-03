@@ -4,7 +4,9 @@ WBRAは、コネクトームなどを利用してつくられる静的な構成�
 なおWBRAには大雑把には脳全体のモジュール構成情報を網羅し、さらに脳内だけでなく外界への入出力に結合している。
 脳器官の種別としてはヒトに準拠しますが、すべての脳器官、部位を記述するわけではありません。
 
-[WBAIのロードマップ](http://wba-initiative.org/wiki/ロードマップ)では、当面齧歯類の認知機能を対象にすることになっているため、言語などに関する機能については言及していません。  
+[WBAIのロードマップ](http://wba-initiative.org/wiki/%E5%85%A8%E8%84%B3%E5%8F%82%E7%85%A7%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3
+
+)では、当面齧歯類の認知機能を対象にすることになっているため、言語などに関する機能については言及していません。  
 接続関係についてはコネクトーム資料（下記 Virtual Brain など）を用いて検証していく予定です。
 
 現状不確かな部分については「？」をつけています。
@@ -13,8 +15,11 @@ WBRAは、コネクトームなどを利用してつくられる静的な構成�
 
 [[ToDo]]
 
-参考文献：
-* [The Cognitive Computational Neuroscience Book](https://grey.colorado.edu/CompCogNeuro/index.php/CCNBook/Main)
+
+* [全脳参照アーキテクチャ： WBRA](http://wba-initiative.org/wiki/%E5%85%A8%E8%84%B3%E5%8F%82%E7%85%A7%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3)
+
+
+
 * [The Virtual Brain Project | Institut de Neurosciences des Systèmes](http://ins.univ-amu.fr/cross-cutting-research/the-virtual-brain-project/)
 * [Cognitive Consilience（脳回路図）](http://www.frontiersin.org/files/cognitiveconsilience/index.html)
 * [脳＠檸檬―戯れ](http://afro.s268.xrea.com/cgi-bin/concept.cgi?mode=text&title=%94%5D)
